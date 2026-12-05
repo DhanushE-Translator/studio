@@ -1,0 +1,2126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dhanush E – Tamil Localization &amp; Linguistic Studio</title>
+    <meta
+      name="description"
+      content="Native English ⇄ Tamil Linguist, Subtitler & AI Data Specialist. Free real-time Tamil localization & subtitle CPS calculator, services, and instant quote studio."
+    />
+    <meta property="og:title" content="Dhanush E – Tamil Localization & Linguistic Studio" />
+    <meta
+      property="og:description"
+      content="Native English ⇄ Tamil Linguist, Subtitler & AI Data Specialist. Free real-time Tamil localization & subtitle CPS calculator, services, and instant quote studio."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#312E81" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Dhanush Loc" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512' fill='none'%3E%3Crect width='512' height='512' rx='112' fill='%23312E81'/%3E%3Crect x='28' y='28' width='456' height='456' rx='88' stroke='%236366F1' stroke-opacity='0.35' stroke-width='4'/%3E%3Cpath d='M136 156H226C285.647 156 334 204.353 334 264C334 323.647 285.647 372 226 372H136V156Z' stroke='%23FFFFFF' stroke-width='28' stroke-linejoin='round'/%3E%3Cpath d='M224 214H376' stroke='%2310B981' stroke-width='24' stroke-linecap='round'/%3E%3Cpath d='M342 182L376 214L342 246' stroke='%2310B981' stroke-width='24' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M376 314H224' stroke='%23A5B4FC' stroke-width='24' stroke-linecap='round'/%3E%3Cpath d='M258 282L224 314L258 346' stroke='%23A5B4FC' stroke-width='24' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..500&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent dark-mode flash before Tailwind renders -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('dhanush-studio-theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = stored ? stored === 'dark' : prefersDark;
+          document.documentElement.classList.toggle('dark', isDark);
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Tailwind CSS CDN (Zero build tools required) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              display: ['"Plus Jakarta Sans"', '"Noto Sans Tamil"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+              sans: ['"DM Sans"', '"Noto Sans Tamil"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+              mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'monospace'],
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      html {
+        font-family: "DM Sans", "Noto Sans Tamil", ui-sans-serif, system-ui, sans-serif;
+        scroll-behavior: smooth;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      h1, h2, h3, h4 {
+        font-family: "Plus Jakarta Sans", "Noto Sans Tamil", ui-sans-serif, system-ui, sans-serif;
+        text-wrap: balance;
+      }
+
+      .dark body {
+        letter-spacing: 0.005em;
+      }
+
+      .tab-panel {
+        animation: panelEnter 170ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      @keyframes panelEnter {
+        from {
+          opacity: 0;
+          transform: translateY(6px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        *, *::before, *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="min-h-screen bg-slate-50 text-slate-900 antialiased transition-colors duration-200 dark:bg-slate-950 dark:text-slate-100">
+    <!-- Top Bar Contract: 3 clean single-row zones -->
+    <header class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/90 backdrop-blur-md dark:border-slate-800/80 dark:bg-slate-950/90">
+      <div class="mx-auto flex h-16 max-w-6xl items-center justify-between gap-8 px-4 sm:px-6 lg:px-8">
+        <!-- Zone 1: Single-line Brand Wordmark -->
+        <button
+          type="button"
+          data-nav-tab="calculator"
+          class="truncate text-left font-display text-base font-bold tracking-tight text-indigo-950 transition-colors hover:text-indigo-700 dark:text-slate-100 dark:hover:text-indigo-300 whitespace-nowrap shrink-0 cursor-pointer"
+        >
+          Dhanush E <span class="font-normal text-slate-400 dark:text-slate-600">|</span>
+          <span class="text-indigo-800 dark:text-indigo-400">Localization Studio</span>
+        </button>
+
+        <!-- Zone 2: Clean Single-Line Navigation Links -->
+        <nav aria-label="Primary sections" class="hidden items-center gap-7 text-sm font-medium md:flex">
+          <button
+            type="button"
+            data-nav-tab="calculator"
+            data-scroll="true"
+            class="header-nav-link border-b-2 py-1 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+          >
+            Calculator
+          </button>
+          <button
+            type="button"
+            data-nav-tab="services"
+            data-scroll="true"
+            class="header-nav-link border-b-2 py-1 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+          >
+            Services
+          </button>
+          <button
+            type="button"
+            data-nav-tab="quote"
+            data-scroll="true"
+            class="header-nav-link border-b-2 py-1 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+          >
+            Instant Quote
+          </button>
+          <a
+            href="https://dhanushe-translator.github.io/portfolio/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-1 border-b-2 border-transparent py-1 text-slate-600 transition-colors hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-100 whitespace-nowrap shrink-0"
+          >
+            <span>Portfolio</span>
+            <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+            </svg>
+          </a>
+        </nav>
+
+        <!-- Zone 3: Theme Toggle & Primary Action -->
+        <div class="flex items-center gap-2.5 shrink-0">
+          <button
+            id="theme-toggle-btn"
+            type="button"
+            aria-label="Toggle dark mode"
+            title="Toggle dark mode"
+            class="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-700 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800 shrink-0 cursor-pointer"
+          >
+            <!-- Sun Icon (shown in dark mode) -->
+            <svg id="icon-sun" class="hidden h-4 w-4 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" /><path d="M12 2v2" /><path d="M12 20v2" /><path d="m4.93 4.93 1.41 1.41" /><path d="m17.66 17.66 1.41 1.41" /><path d="M2 12h2" /><path d="M20 12h2" /><path d="m6.34 17.66-1.41 1.41" /><path d="m19.07 4.93-1.41 1.41" />
+            </svg>
+            <!-- Moon Icon (shown in light mode) -->
+            <svg id="icon-moon" class="h-4 w-4 text-indigo-900" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            data-nav-tab="quote"
+            data-scroll="true"
+            class="hidden rounded-lg bg-indigo-900 px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-indigo-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 sm:inline-flex dark:bg-indigo-600 dark:hover:bg-indigo-500 whitespace-nowrap shrink-0 cursor-pointer"
+          >
+            Request Quote
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="border-b border-slate-200 bg-white dark:border-slate-800/80 dark:bg-slate-900/40">
+      <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
+        <div class="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+          <div class="max-w-3xl space-y-4">
+            <div class="flex flex-wrap items-center gap-3">
+              <div class="inline-flex items-center gap-2 rounded-full border border-emerald-200/90 bg-emerald-50/90 px-3 py-1 text-xs font-medium text-emerald-800 dark:border-emerald-900/70 dark:bg-emerald-950/50 dark:text-emerald-300">
+                <span class="relative flex h-2 w-2 shrink-0" aria-hidden="true">
+                  <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-500 opacity-75"></span>
+                  <span class="relative inline-flex h-2 w-2 rounded-full bg-emerald-500"></span>
+                </span>
+                <span>Available for Tamil Localization &amp; QA Projects</span>
+              </div>
+            </div>
+
+            <h1 class="text-3xl font-extrabold tracking-tight text-slate-950 sm:text-4xl lg:text-[2.65rem] lg:leading-[1.12] dark:text-white">
+              Dhanush E
+              <span class="font-light text-slate-300 dark:text-slate-700">|</span>
+              <span class="text-indigo-900 dark:text-indigo-300">Localization Studio</span>
+            </h1>
+
+            <p class="text-base leading-relaxed text-slate-600 sm:text-lg dark:text-slate-300">
+              Native English ⇄ Tamil Linguist, Subtitler &amp; AI Data Specialist
+            </p>
+
+            <!-- Verified Credentials Row -->
+            <ul
+              aria-label="Verified credentials"
+              class="flex flex-wrap items-center gap-x-6 gap-y-2.5 pt-2 text-sm text-slate-700 dark:text-slate-300"
+            >
+              <li class="inline-flex items-center gap-2">
+                <svg class="h-4 w-4 shrink-0 text-emerald-600 dark:text-emerald-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /><path d="m9 12 2 2 4-4" />
+                </svg>
+                <span class="font-medium text-slate-900 dark:text-slate-100">ProZ.com Onboarded Linguist</span>
+              </li>
+              <li class="inline-flex items-center gap-2">
+                <svg class="h-4 w-4 shrink-0 text-emerald-600 dark:text-emerald-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /><path d="m9 12 2 2 4-4" />
+                </svg>
+                <span class="font-medium text-slate-900 dark:text-slate-100">Native Tamil Speaker</span>
+              </li>
+              <li class="inline-flex items-center gap-2">
+                <svg class="h-4 w-4 shrink-0 text-emerald-600 dark:text-emerald-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /><path d="m9 12 2 2 4-4" />
+                </svg>
+                <span class="font-medium text-slate-900 dark:text-slate-100">Engineering Background (B.E. EEE)</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Hero Primary Actions -->
+          <div class="flex flex-wrap items-center gap-3 shrink-0">
+            <a
+              href="https://dhanushe-translator.github.io/portfolio/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 rounded-xl bg-indigo-900 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-indigo-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 dark:bg-indigo-600 dark:hover:bg-indigo-500 whitespace-nowrap shrink-0"
+            >
+              <span>View Portfolio</span>
+              <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+              </svg>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/dhanush-e-44ab6a413"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 rounded-xl border border-indigo-200 bg-white px-4 py-2.5 text-sm font-semibold text-indigo-900 transition-colors hover:border-indigo-300 hover:bg-indigo-50/70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 dark:border-indigo-800/80 dark:bg-slate-900 dark:text-indigo-200 dark:hover:border-indigo-700 dark:hover:bg-indigo-950/60 whitespace-nowrap shrink-0"
+            >
+              <svg class="h-4 w-4 shrink-0 text-indigo-700 dark:text-indigo-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect width="4" height="12" x="2" y="9" /><circle cx="4" cy="4" r="2" />
+              </svg>
+              <span>LinkedIn Profile / DM</span>
+            </a>
+
+            <!-- PWA Install Button (hidden unless browser fires beforeinstallprompt or iOS Safari) -->
+            <button
+              id="pwa-install-btn"
+              type="button"
+              class="hidden items-center gap-2 rounded-lg border border-emerald-600/30 bg-emerald-600/10 px-4 py-2 text-sm font-medium text-emerald-700 transition-colors hover:bg-emerald-600/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 dark:border-emerald-400/30 dark:bg-emerald-400/10 dark:text-emerald-300 dark:hover:bg-emerald-400/20 whitespace-nowrap shrink-0 cursor-pointer"
+            >
+              <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><polyline points="7 10 12 15 17 10" /><line x1="12" x2="12" y1="15" y2="3" />
+              </svg>
+              <span id="pwa-install-label">Install App</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Studio Workspace -->
+    <main id="studio-workspace" class="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-10 lg:px-8">
+      <!-- Tab Bar -->
+      <div
+        role="tablist"
+        aria-label="Studio workspace tabs"
+        class="mb-8 flex flex-col gap-1.5 rounded-2xl border border-slate-200 bg-slate-100/90 p-1.5 sm:flex-row dark:border-slate-800 dark:bg-slate-900"
+      >
+        <button
+          id="tab-calculator"
+          role="tab"
+          type="button"
+          data-tab="calculator"
+          aria-selected="true"
+          aria-controls="panel-calculator"
+          class="studio-tab relative flex flex-1 items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 whitespace-nowrap cursor-pointer"
+        >
+          <svg class="tab-icon h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect width="16" height="20" x="4" y="2" rx="2" /><line x1="8" x2="16" y1="6" y2="6" /><line x1="16" x2="16" y1="14" y2="18" /><path d="M16 10h.01" /><path d="M12 10h.01" /><path d="M8 10h.01" /><path d="M12 14h.01" /><path d="M8 14h.01" /><path d="M12 18h.01" /><path d="M8 18h.01" />
+          </svg>
+          <span class="truncate">Localization &amp; Subtitle Calculator</span>
+        </button>
+
+        <button
+          id="tab-services"
+          role="tab"
+          type="button"
+          data-tab="services"
+          aria-selected="false"
+          aria-controls="panel-services"
+          class="studio-tab relative flex flex-1 items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 whitespace-nowrap cursor-pointer"
+        >
+          <svg class="tab-icon h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" /><rect width="20" height="14" x="2" y="6" rx="2" />
+          </svg>
+          <span class="truncate">Services &amp; Track Record</span>
+        </button>
+
+        <button
+          id="tab-quote"
+          role="tab"
+          type="button"
+          data-tab="quote"
+          aria-selected="false"
+          aria-controls="panel-quote"
+          class="studio-tab relative flex flex-1 items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 whitespace-nowrap cursor-pointer"
+        >
+          <svg class="tab-icon h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+          </svg>
+          <span class="truncate">Instant Quote &amp; Direct Contact</span>
+        </button>
+      </div>
+
+      <!-- =====================================================================
+           TAB 1: LOCALIZATION & SUBTITLE CALCULATOR
+      ====================================================================== -->
+      <section
+        id="panel-calculator"
+        role="tabpanel"
+        aria-labelledby="tab-calculator"
+        class="tab-panel space-y-8"
+      >
+        <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+          <div class="space-y-1.5">
+            <h2 class="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100">
+              Localization &amp; Subtitle Calculator
+            </h2>
+            <p class="max-w-2xl text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+              Paste English or Tamil dialogue, technical copy, or SRT lines to measure real-time
+              reading speed (CPS), verify 42-character broadcast line limits, and calculate instant
+              localization pricing.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2 text-xs">
+            <span class="text-slate-500 dark:text-slate-400">Try sample:</span>
+            <button type="button" data-sample="tamilSubtitle" class="sample-btn rounded-md border border-slate-200 bg-white px-2.5 py-1.5 font-medium text-slate-700 transition-colors hover:border-indigo-300 hover:text-indigo-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-indigo-700 dark:hover:text-indigo-300 whitespace-nowrap shrink-0 cursor-pointer">
+              Tamil Subtitle
+            </button>
+            <button type="button" data-sample="englishFast" class="sample-btn rounded-md border border-slate-200 bg-white px-2.5 py-1.5 font-medium text-slate-700 transition-colors hover:border-indigo-300 hover:text-indigo-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-indigo-700 dark:hover:text-indigo-300 whitespace-nowrap shrink-0 cursor-pointer">
+              Fast SRT Warning
+            </button>
+            <button type="button" data-sample="bilingualTechnical" class="sample-btn rounded-md border border-slate-200 bg-white px-2.5 py-1.5 font-medium text-slate-700 transition-colors hover:border-indigo-300 hover:text-indigo-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-indigo-700 dark:hover:text-indigo-300 whitespace-nowrap shrink-0 cursor-pointer">
+              Bilingual Tech
+            </button>
+            <button type="button" data-sample="creatorReelHook" class="sample-btn rounded-md border border-slate-200 bg-white px-2.5 py-1.5 font-medium text-slate-700 transition-colors hover:border-indigo-300 hover:text-indigo-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-indigo-700 dark:hover:text-indigo-300 whitespace-nowrap shrink-0 cursor-pointer">
+              Creator Reel Hook
+            </button>
+          </div>
+        </div>
+
+        <!-- Main Editor Workspace -->
+        <div class="rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
+          <!-- Editor Toolbar -->
+          <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 px-5 py-3.5 dark:border-slate-800">
+            <div class="flex flex-wrap items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
+              <svg class="h-4 w-4 text-indigo-700 dark:text-indigo-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /><path d="M14 2v4a2 2 0 0 0 2 2h4" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" />
+              </svg>
+              <span class="font-medium text-slate-700 dark:text-slate-300">Source / Subtitle Text</span>
+              <span aria-hidden="true">·</span>
+              <span id="calc-script-summary">English &amp; Tamil Unicode ready</span>
+              <span id="calc-line-dot" class="hidden" aria-hidden="true">·</span>
+              <span id="calc-line-count" class="hidden font-mono tabular-nums"></span>
+            </div>
+
+            <div class="flex items-center gap-2">
+              <button
+                id="btn-copy-analysis"
+                type="button"
+                class="inline-flex items-center gap-1.5 rounded-lg bg-indigo-900 px-3.5 py-2 text-xs font-medium text-white transition-colors hover:bg-indigo-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 dark:bg-indigo-600 dark:hover:bg-indigo-500 whitespace-nowrap shrink-0 cursor-pointer"
+              >
+                <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" /><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                </svg>
+                <span>Copy Analysis</span>
+              </button>
+
+              <button
+                id="btn-clear-text"
+                type="button"
+                class="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-transparent px-3.5 py-2 text-xs font-medium text-slate-700 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-500 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800 whitespace-nowrap shrink-0 cursor-pointer"
+              >
+                <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 6h18" /><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6" /><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2" />
+                </svg>
+                <span>Clear Text</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Textarea & Controls -->
+          <div class="p-5">
+            <label for="localization-textarea" class="sr-only">Enter English or Tamil text for analysis</label>
+            <textarea
+              id="localization-textarea"
+              rows="7"
+              spellcheck="false"
+              placeholder="Type or paste English or Tamil (தமிழ்) text or subtitle lines here...&#10;Example: மின்சார வாகனத்தின் பேட்டரி வெப்பநிலையை உடனுக்குடன் கண்காணிக்கவும்."
+              class="w-full resize-y rounded-xl border border-slate-200 bg-slate-50/70 p-4 text-base leading-relaxed text-slate-900 placeholder:text-slate-400 focus:border-indigo-600 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-600/20 dark:border-slate-800 dark:bg-slate-950/60 dark:text-slate-100 dark:placeholder:text-slate-500 dark:focus:border-indigo-400 dark:focus:bg-slate-950 dark:focus:ring-indigo-400/20"
+            ></textarea>
+
+            <!-- Compact Text Formatting Utilities -->
+            <div class="mt-3 flex flex-wrap items-center gap-2">
+              <span class="text-xs font-medium text-slate-500 dark:text-slate-400">Quick format:</span>
+              <button type="button" data-format="uppercase" class="format-btn rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-medium text-slate-700 transition-colors hover:border-indigo-300 hover:bg-indigo-50/60 hover:text-indigo-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-300 dark:hover:border-indigo-600 dark:hover:bg-indigo-950/60 dark:hover:text-indigo-200 whitespace-nowrap shrink-0 cursor-pointer">
+                UPPERCASE
+              </button>
+              <button type="button" data-format="lowercase" class="format-btn rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-medium text-slate-700 transition-colors hover:border-indigo-300 hover:bg-indigo-50/60 hover:text-indigo-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-300 dark:hover:border-indigo-600 dark:hover:bg-indigo-950/60 dark:hover:text-indigo-200 whitespace-nowrap shrink-0 cursor-pointer">
+                lowercase
+              </button>
+              <button type="button" data-format="title" class="format-btn rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-medium text-slate-700 transition-colors hover:border-indigo-300 hover:bg-indigo-50/60 hover:text-indigo-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-300 dark:hover:border-indigo-600 dark:hover:bg-indigo-950/60 dark:hover:text-indigo-200 whitespace-nowrap shrink-0 cursor-pointer">
+                Title Case
+              </button>
+              <button type="button" data-format="clean-spaces" class="format-btn rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-medium text-slate-700 transition-colors hover:border-emerald-300 hover:bg-emerald-50/60 hover:text-emerald-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-300 dark:hover:border-emerald-700 dark:hover:bg-emerald-950/50 dark:hover:text-emerald-300 whitespace-nowrap shrink-0 cursor-pointer">
+                Clean Extra Spaces
+              </button>
+            </div>
+
+            <!-- Video Duration Control Strip -->
+            <div class="mt-4 flex flex-col gap-3 border-t border-slate-100 pt-4 sm:flex-row sm:items-center sm:justify-between dark:border-slate-800/80">
+              <div class="flex flex-wrap items-center gap-3">
+                <label for="video-duration-input" class="inline-flex items-center gap-2 text-sm font-medium text-slate-700 dark:text-slate-300">
+                  <svg class="h-4 w-4 text-indigo-700 dark:text-indigo-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" />
+                  </svg>
+                  <span>Video Duration (seconds)</span>
+                </label>
+                <div class="flex items-center gap-2">
+                  <input
+                    id="video-duration-input"
+                    type="number"
+                    min="0.5"
+                    step="0.5"
+                    inputmode="decimal"
+                    value="5"
+                    class="w-24 rounded-lg border border-slate-200 bg-white px-3 py-1.5 font-mono text-sm font-medium tabular-nums text-slate-900 focus:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-600/20 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:focus:border-indigo-400"
+                  />
+                  <span class="text-xs text-slate-500 dark:text-slate-400">sec</span>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-1.5 text-xs">
+                <span class="mr-1 text-slate-500 dark:text-slate-400">Quick presets:</span>
+                <button type="button" data-duration="3" class="duration-preset-btn rounded-md px-2.5 py-1 font-mono tabular-nums transition-colors cursor-pointer">3s</button>
+                <button type="button" data-duration="4" class="duration-preset-btn rounded-md px-2.5 py-1 font-mono tabular-nums transition-colors cursor-pointer">4s</button>
+                <button type="button" data-duration="5" class="duration-preset-btn rounded-md px-2.5 py-1 font-mono tabular-nums transition-colors cursor-pointer">5s</button>
+                <button type="button" data-duration="7" class="duration-preset-btn rounded-md px-2.5 py-1 font-mono tabular-nums transition-colors cursor-pointer">7s</button>
+                <button type="button" data-duration="15" class="duration-preset-btn rounded-md px-2.5 py-1 font-mono tabular-nums transition-colors cursor-pointer">15s</button>
+                <button type="button" data-duration="30" class="duration-preset-btn rounded-md px-2.5 py-1 font-mono tabular-nums transition-colors cursor-pointer">30s</button>
+                <button type="button" data-duration="60" class="duration-preset-btn rounded-md px-2.5 py-1 font-mono tabular-nums transition-colors cursor-pointer">60s</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Real-Time Metrics Grid -->
+        <div class="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
+          <!-- Metric 1: Word & Character Count -->
+          <div class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+            <div>
+              <p class="text-sm font-medium text-slate-500 dark:text-slate-400">Volume &amp; Character Count</p>
+              <div class="mt-3 flex items-baseline gap-2">
+                <span id="metric-word-count" class="font-mono text-4xl font-semibold tracking-tight tabular-nums text-slate-900 dark:text-slate-100">0</span>
+                <span id="metric-word-label" class="text-sm font-medium text-slate-500 dark:text-slate-400">words</span>
+              </div>
+            </div>
+
+            <dl class="mt-6 grid grid-cols-2 gap-4 border-t border-slate-100 pt-4 dark:border-slate-800">
+              <div>
+                <dt class="text-xs text-slate-500 dark:text-slate-400">With spaces</dt>
+                <dd id="metric-chars-with" class="mt-1 font-mono text-lg font-semibold tabular-nums text-slate-900 dark:text-slate-100">0</dd>
+              </div>
+              <div>
+                <dt class="text-xs text-slate-500 dark:text-slate-400">Without spaces</dt>
+                <dd id="metric-chars-without" class="mt-1 font-mono text-lg font-semibold tabular-nums text-slate-900 dark:text-slate-100">0</dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- Metric 2: Subtitle Reading Speed (CPS) -->
+          <div class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <p class="text-sm font-medium text-slate-500 dark:text-slate-400">Subtitle Reading Speed</p>
+                <span class="font-mono text-xs tabular-nums text-slate-500 dark:text-slate-400">Limit ≤ 17 CPS</span>
+              </div>
+
+              <div class="mt-3 flex items-baseline gap-2">
+                <span id="metric-cps-value" class="font-mono text-4xl font-semibold tracking-tight tabular-nums text-slate-900 dark:text-slate-100">0.0</span>
+                <span class="text-sm font-medium text-slate-500 dark:text-slate-400">CPS</span>
+              </div>
+
+              <div class="mt-4">
+                <div id="cps-badge-safe" class="hidden inline-flex items-center gap-2 rounded-lg border border-emerald-200 bg-emerald-50 px-3 py-1.5 text-xs font-semibold text-emerald-800 dark:border-emerald-900/60 dark:bg-emerald-950/50 dark:text-emerald-300">
+                  <svg class="h-4 w-4 shrink-0 text-emerald-600 dark:text-emerald-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10" /><path d="m9 12 2 2 4-4" />
+                  </svg>
+                  <span>Safe (Optimal)</span>
+                </div>
+
+                <div id="cps-badge-fast" class="hidden inline-flex items-center gap-2 rounded-lg border border-amber-200 bg-amber-50 px-3 py-1.5 text-xs font-semibold text-amber-900 dark:border-amber-900/60 dark:bg-amber-950/50 dark:text-amber-300">
+                  <svg class="h-4 w-4 shrink-0 text-amber-600 dark:text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /><path d="M12 9v4" /><path d="M12 17h.01" />
+                  </svg>
+                  <span>Too Fast (Needs Split)</span>
+                </div>
+
+                <p id="cps-badge-idle" class="text-xs text-slate-500 dark:text-slate-400">
+                  Enter text and a duration above 0s to evaluate subtitle reading speed.
+                </p>
+              </div>
+            </div>
+
+            <div id="cps-guidance" class="mt-6 border-t border-slate-100 pt-4 text-xs text-slate-600 dark:border-slate-800 dark:text-slate-400">
+              Broadcast benchmark: ≤ 17 characters per second.
+            </div>
+          </div>
+
+          <!-- Metric 3: Estimated Translation Cost -->
+          <div class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 md:col-span-2 lg:col-span-1 dark:border-slate-800 dark:bg-slate-900">
+            <div>
+              <p class="text-sm font-medium text-slate-500 dark:text-slate-400">Estimated Translation Cost</p>
+              <div class="mt-4 space-y-3">
+                <div class="flex items-baseline justify-between gap-2">
+                  <span class="text-xs text-slate-500 dark:text-slate-400">INR (₹2.00 / word)</span>
+                  <span id="metric-cost-inr" class="font-mono text-2xl font-semibold tabular-nums text-indigo-900 dark:text-indigo-300">₹0.00</span>
+                </div>
+                <div class="flex items-baseline justify-between gap-2 border-t border-slate-100 pt-3 dark:border-slate-800">
+                  <span class="text-xs text-slate-500 dark:text-slate-400">EUR (€0.04 / word)</span>
+                  <span id="metric-cost-eur" class="font-mono text-2xl font-semibold tabular-nums text-emerald-700 dark:text-emerald-400">€0.00</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 border-t border-slate-100 pt-4 dark:border-slate-800">
+              <button
+                id="btn-calc-to-quote"
+                type="button"
+                class="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-indigo-200 bg-indigo-50/70 px-4 py-2 text-xs font-semibold text-indigo-900 transition-colors hover:bg-indigo-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 dark:border-indigo-900/70 dark:bg-indigo-950/50 dark:text-indigo-200 dark:hover:bg-indigo-900/50 whitespace-nowrap cursor-pointer"
+              >
+                <span id="btn-calc-to-quote-label">Open Instant Quote Form</span>
+                <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 42-Character Broadcast Line-Break Compliance Strip -->
+        <div id="line-compliance-box" class="hidden rounded-2xl border p-5">
+          <div class="flex items-start gap-3">
+            <svg id="line-icon-warn" class="hidden mt-0.5 h-5 w-5 shrink-0 text-amber-600 dark:text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /><path d="M12 9v4" /><path d="M12 17h.01" />
+            </svg>
+            <svg id="line-icon-ok" class="hidden mt-0.5 h-5 w-5 shrink-0 text-emerald-600 dark:text-emerald-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" /><path d="m9 12 2 2 4-4" />
+            </svg>
+            <div>
+              <h3 id="line-compliance-title" class="text-sm font-semibold"></h3>
+              <p id="line-compliance-sub" class="mt-1 text-xs"></p>
+            </div>
+          </div>
+          <ul id="line-issues-list" class="hidden mt-4 divide-y divide-amber-200/70 border-t border-amber-200/80 pt-2 text-xs dark:divide-amber-900/50 dark:border-amber-900/50"></ul>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           TAB 2: SERVICES & TRACK RECORD
+      ====================================================================== -->
+      <section
+        id="panel-services"
+        role="tabpanel"
+        aria-labelledby="tab-services"
+        class="tab-panel hidden space-y-12"
+      >
+        <div class="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
+          <div class="space-y-1.5">
+            <h2 class="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100">
+              Core Linguistic &amp; Technical Services
+            </h2>
+            <p class="max-w-2xl text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+              End-to-end English ⇄ Tamil localization, broadcast subtitling, AI speech/text QA,
+              and engineering documentation backed by an Electrical &amp; Electronics Engineering
+              foundation.
+            </p>
+          </div>
+
+          <a
+            href="https://dhanushe-translator.github.io/portfolio/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 text-sm font-semibold text-indigo-800 transition-colors hover:text-indigo-600 dark:text-indigo-300 dark:hover:text-indigo-200 whitespace-nowrap shrink-0"
+          >
+            <span>Explore Full Portfolio</span>
+            <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- 5 Core Services Grid + Custom NDA Card -->
+        <div class="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
+          <!-- Service 01 -->
+          <article class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 transition-colors hover:border-indigo-300 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-700">
+            <div>
+              <div class="flex items-baseline justify-between gap-3">
+                <span class="font-mono text-sm font-semibold tabular-nums text-indigo-700 dark:text-indigo-400">01.</span>
+                <span class="font-mono text-xs font-medium tabular-nums text-emerald-700 dark:text-emerald-400">€0.04/word · ₹2.00/word</span>
+              </div>
+              <h3 class="mt-3 text-lg font-semibold leading-snug text-slate-900 dark:text-slate-100">
+                English ⇄ Tamil Translation &amp; Localization
+              </h3>
+              <p class="mt-1.5 text-xs font-medium text-slate-500 dark:text-slate-400">
+                Technical · General · Automotive · YouTube Videos, Reels &amp; Creator Scripts
+              </p>
+              <p class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                Culturally accurate, domain-faithful English to Tamil and Tamil to English translation covering technical manuals, automotive diagnostics, UI strings, YouTube videos, Reels, creator scripts, and general business communication.
+              </p>
+            </div>
+            <div class="mt-6 border-t border-slate-100 pt-4 dark:border-slate-800">
+              <button type="button" data-quote-service="English ⇄ Tamil Translation &amp; Localization" data-quote-unit="Words" class="service-quote-btn inline-flex items-center gap-1.5 text-sm font-semibold text-indigo-800 transition-colors hover:text-indigo-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 dark:text-indigo-300 dark:hover:text-indigo-200 cursor-pointer">
+                <span>Request Quote</span>
+                <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Service 02 -->
+          <article class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 transition-colors hover:border-indigo-300 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-700">
+            <div>
+              <div class="flex items-baseline justify-between gap-3">
+                <span class="font-mono text-sm font-semibold tabular-nums text-indigo-700 dark:text-indigo-400">02.</span>
+                <span class="font-mono text-xs font-medium tabular-nums text-emerald-700 dark:text-emerald-400">Custom per minute · Broadcast spec</span>
+              </div>
+              <h3 class="mt-3 text-lg font-semibold leading-snug text-slate-900 dark:text-slate-100">
+                Broadcast-Grade Subtitling &amp; SRT Timing
+              </h3>
+              <p class="mt-1.5 text-xs font-medium text-slate-500 dark:text-slate-400">
+                Strict CPS &amp; Line-Break Compliance · YouTube Videos, Reels &amp; Creator Scripts
+              </p>
+              <p class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                Frame-accurate spotting, natural dialogue condensation, strict ≤17 CPS reading-speed discipline, and 42-character line-break compliance for broadcast media, YouTube videos, Reels, and creator scripts in clean UTF-8 SRT or VTT formats.
+              </p>
+            </div>
+            <div class="mt-6 border-t border-slate-100 pt-4 dark:border-slate-800">
+              <button type="button" data-quote-service="Broadcast-Grade Subtitling &amp; SRT Timing" data-quote-unit="Audio Minutes" class="service-quote-btn inline-flex items-center gap-1.5 text-sm font-semibold text-indigo-800 transition-colors hover:text-indigo-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 dark:text-indigo-300 dark:hover:text-indigo-200 cursor-pointer">
+                <span>Request Quote</span>
+                <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Service 03 -->
+          <article class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 transition-colors hover:border-indigo-300 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-700">
+            <div>
+              <div class="flex items-baseline justify-between gap-3">
+                <span class="font-mono text-sm font-semibold tabular-nums text-indigo-700 dark:text-indigo-400">03.</span>
+                <span class="font-mono text-xs font-medium tabular-nums text-emerald-700 dark:text-emerald-400">Hourly or per-task pricing</span>
+              </div>
+              <h3 class="mt-3 text-lg font-semibold leading-snug text-slate-900 dark:text-slate-100">
+                AI Speech &amp; Text Data Annotation / Validation
+              </h3>
+              <p class="mt-1.5 text-xs font-medium text-slate-500 dark:text-slate-400">
+                ASR Audio · NLP · LLM Evaluation
+              </p>
+              <p class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                Proven track record auditing Tamil speech datasets, phonetic transcription checks, intent labeling, and bilingual prompt/response validation under strict guideline adherence.
+              </p>
+            </div>
+            <div class="mt-6 border-t border-slate-100 pt-4 dark:border-slate-800">
+              <button type="button" data-quote-service="AI Speech &amp; Text Data Annotation / Validation" data-quote-unit="Audio Minutes" class="service-quote-btn inline-flex items-center gap-1.5 text-sm font-semibold text-indigo-800 transition-colors hover:text-indigo-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 dark:text-indigo-300 dark:hover:text-indigo-200 cursor-pointer">
+                <span>Request Quote</span>
+                <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Service 04 -->
+          <article class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 transition-colors hover:border-indigo-300 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-700">
+            <div>
+              <div class="flex items-baseline justify-between gap-3">
+                <span class="font-mono text-sm font-semibold tabular-nums text-indigo-700 dark:text-indigo-400">04.</span>
+                <span class="font-mono text-xs font-medium tabular-nums text-emerald-700 dark:text-emerald-400">Per project or per page</span>
+              </div>
+              <h3 class="mt-3 text-lg font-semibold leading-snug text-slate-900 dark:text-slate-100">
+                High-Accuracy Data Entry &amp; Document Formatting
+              </h3>
+              <p class="mt-1.5 text-xs font-medium text-slate-500 dark:text-slate-400">
+                Bilingual Datasets · Clean Layouts
+              </p>
+              <p class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                Precision data capture, structured spreadsheet normalization, Unicode Tamil verification, and print-ready document formatting across Word, Excel, and PDF workflows.
+              </p>
+            </div>
+            <div class="mt-6 border-t border-slate-100 pt-4 dark:border-slate-800">
+              <button type="button" data-quote-service="High-Accuracy Data Entry &amp; Document Formatting" data-quote-unit="Pages" class="service-quote-btn inline-flex items-center gap-1.5 text-sm font-semibold text-indigo-800 transition-colors hover:text-indigo-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 dark:text-indigo-300 dark:hover:text-indigo-200 cursor-pointer">
+                <span>Request Quote</span>
+                <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Service 05 -->
+          <article class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 transition-colors hover:border-indigo-300 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-700">
+            <div>
+              <div class="flex items-baseline justify-between gap-3">
+                <span class="font-mono text-sm font-semibold tabular-nums text-indigo-700 dark:text-indigo-400">05.</span>
+                <span class="font-mono text-xs font-medium tabular-nums text-emerald-700 dark:text-emerald-400">Per page · Equation-accurate</span>
+              </div>
+              <h3 class="mt-3 text-lg font-semibold leading-snug text-slate-900 dark:text-slate-100">
+                Academic Handwritten Notes to Clean Digital PDF
+              </h3>
+              <p class="mt-1.5 text-xs font-medium text-slate-500 dark:text-slate-400">
+                Engineering &amp; Science Specialization
+              </p>
+              <p class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                Conversion of handwritten engineering and science lecture notes, derivations, and technical schematics into crisp, searchable, publication-grade digital PDFs.
+              </p>
+            </div>
+            <div class="mt-6 border-t border-slate-100 pt-4 dark:border-slate-800">
+              <button type="button" data-quote-service="Academic Handwritten Notes to Clean Digital PDF" data-quote-unit="Pages" class="service-quote-btn inline-flex items-center gap-1.5 text-sm font-semibold text-indigo-800 transition-colors hover:text-indigo-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 dark:text-indigo-300 dark:hover:text-indigo-200 cursor-pointer">
+                <span>Request Quote</span>
+                <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- 6th Editorial Slot: Direct Engagement & NDA Summary -->
+          <aside class="flex flex-col justify-between rounded-2xl border border-indigo-200/80 bg-indigo-950 p-6 text-white dark:border-indigo-900/70 dark:bg-indigo-950/90">
+            <div>
+              <div class="flex items-center gap-2 text-xs font-medium text-emerald-300">
+                <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" />
+                </svg>
+                <span>NDA-Ready Direct Collaboration</span>
+              </div>
+              <h3 class="mt-3 text-lg font-semibold leading-snug text-white">
+                Need a custom Tamil localization workflow?
+              </h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-indigo-100/85">
+                Available for agency vendor rosters, ongoing AI data annotation batches, and fixed-scope technical or academic conversion deliverables.
+              </p>
+            </div>
+            <div class="mt-6 flex flex-wrap items-center gap-3 border-t border-indigo-800/80 pt-4">
+              <button type="button" data-quote-service="Custom / Multi-Service Project" data-quote-unit="Words" class="service-quote-btn inline-flex items-center gap-2 rounded-lg bg-emerald-500 px-4 py-2 text-xs font-semibold text-slate-950 transition-colors hover:bg-emerald-400 whitespace-nowrap shrink-0 cursor-pointer">
+                <span>Start Custom Inquiry</span>
+                <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+              </button>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Track Record Highlights -->
+        <div class="border-t border-slate-200 pt-10 dark:border-slate-800">
+          <div class="space-y-1.5">
+            <h3 class="text-xl font-bold tracking-tight text-slate-900 dark:text-slate-100">
+              Track Record Highlights
+            </h3>
+            <p class="max-w-2xl text-sm text-slate-600 dark:text-slate-400">
+              Verified project execution across Tamil speech datasets, linguistic annotation pipelines, and confidential agency partnerships.
+            </p>
+          </div>
+
+          <div class="mt-6 grid grid-cols-1 gap-6 md:grid-cols-3">
+            <div class="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+              <p class="text-xs font-semibold text-emerald-700 dark:text-emerald-400">AI Data Quality Assurance</p>
+              <h4 class="mt-2 text-base font-semibold text-slate-900 dark:text-slate-100">Tamil Speech &amp; Audio Validation</h4>
+              <p class="mt-2.5 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+                Completed high-volume Tamil audio verification, speaker diarization checks, and verbatim transcript quality reviews for conversational AI and speech recognition datasets.
+              </p>
+            </div>
+
+            <div class="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+              <p class="text-xs font-semibold text-emerald-700 dark:text-emerald-400">NLP &amp; Bilingual Corpora</p>
+              <h4 class="mt-2 text-base font-semibold text-slate-900 dark:text-slate-100">Linguistic Annotation &amp; Evaluation</h4>
+              <p class="mt-2.5 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+                Delivered consistent semantic annotation, terminology alignment, and cultural nuance QA across English ⇄ Tamil text corpora with strict adherence to client style guides.
+              </p>
+            </div>
+
+            <div class="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+              <p class="text-xs font-semibold text-emerald-700 dark:text-emerald-400">Confidential Enterprise Workflows</p>
+              <h4 class="mt-2 text-base font-semibold text-slate-900 dark:text-slate-100">Active NDA-Verified Vendor Partnerships</h4>
+              <p class="mt-2.5 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+                Trusted long-term contributor under active Non-Disclosure Agreements with international language service providers and AI data platforms, ensuring zero data leakage and punctual delivery.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           TAB 3: INSTANT QUOTE & DIRECT CONTACT
+      ====================================================================== -->
+      <section
+        id="panel-quote"
+        role="tabpanel"
+        aria-labelledby="tab-quote"
+        class="tab-panel hidden space-y-8"
+      >
+        <div class="space-y-1.5">
+          <h2 class="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100">
+            Instant Quote &amp; Direct Contact
+          </h2>
+          <p class="max-w-2xl text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+            Prepare a structured project brief with zero data stored on external servers. Launch
+            directly in your email client or copy formatted details to paste into ProZ.com or
+            LinkedIn.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-start">
+          <!-- Form Panel -->
+          <form
+            id="quote-form"
+            novalidate
+            class="rounded-2xl border border-slate-200 bg-white p-6 lg:col-span-7 dark:border-slate-800 dark:bg-slate-900"
+          >
+            <div class="space-y-5">
+              <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                <!-- Client / Agency Name -->
+                <div>
+                  <label for="quote-client-name" class="block text-sm font-medium text-slate-800 dark:text-slate-200">
+                    Client / Agency Name <span class="text-amber-600 dark:text-amber-400">*</span>
+                  </label>
+                  <input
+                    id="quote-client-name"
+                    type="text"
+                    placeholder="e.g. Global Media Localization"
+                    class="mt-1.5 w-full rounded-xl border border-slate-200 bg-slate-50/70 px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-600 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-600/20 dark:border-slate-700 dark:bg-slate-950/60 dark:text-slate-100 dark:placeholder:text-slate-500 dark:focus:border-indigo-400 dark:focus:bg-slate-950"
+                  />
+                  <p id="err-client-name" class="hidden mt-1.5 text-xs font-medium text-amber-700 dark:text-amber-400"></p>
+                </div>
+
+                <!-- Email -->
+                <div>
+                  <label for="quote-email" class="block text-sm font-medium text-slate-800 dark:text-slate-200">
+                    Email Address <span class="text-amber-600 dark:text-amber-400">*</span>
+                  </label>
+                  <input
+                    id="quote-email"
+                    type="email"
+                    placeholder="pm@agency.com"
+                    class="mt-1.5 w-full rounded-xl border border-slate-200 bg-slate-50/70 px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-600 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-600/20 dark:border-slate-700 dark:bg-slate-950/60 dark:text-slate-100 dark:placeholder:text-slate-500 dark:focus:border-indigo-400 dark:focus:bg-slate-950"
+                  />
+                  <p id="err-email" class="hidden mt-1.5 text-xs font-medium text-amber-700 dark:text-amber-400"></p>
+                </div>
+              </div>
+
+              <!-- Service Category -->
+              <div>
+                <label for="quote-service" class="block text-sm font-medium text-slate-800 dark:text-slate-200">
+                  Service Category
+                </label>
+                <select
+                  id="quote-service"
+                  class="mt-1.5 w-full rounded-xl border border-slate-200 bg-slate-50/70 px-3.5 py-2.5 text-sm text-slate-900 focus:border-indigo-600 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-600/20 dark:border-slate-700 dark:bg-slate-950/60 dark:text-slate-100 dark:focus:border-indigo-400 dark:focus:bg-slate-950"
+                >
+                  <option value="English ⇄ Tamil Translation &amp; Localization">English ⇄ Tamil Translation &amp; Localization</option>
+                  <option value="Broadcast-Grade Subtitling &amp; SRT Timing">Broadcast-Grade Subtitling &amp; SRT Timing</option>
+                  <option value="AI Speech &amp; Text Data Annotation / Validation">AI Speech &amp; Text Data Annotation / Validation</option>
+                  <option value="High-Accuracy Data Entry &amp; Document Formatting">High-Accuracy Data Entry &amp; Document Formatting</option>
+                  <option value="Academic Handwritten Notes to Clean Digital PDF">Academic Handwritten Notes to Clean Digital PDF</option>
+                  <option value="Custom / Multi-Service Project">Custom / Multi-Service Project</option>
+                </select>
+              </div>
+
+              <!-- Word Count / Audio Minutes -->
+              <div>
+                <label for="quote-volume" class="block text-sm font-medium text-slate-800 dark:text-slate-200">
+                  Word Count / Audio Minutes <span class="text-amber-600 dark:text-amber-400">*</span>
+                </label>
+                <div class="mt-1.5 flex flex-col gap-2.5 sm:flex-row">
+                  <input
+                    id="quote-volume"
+                    type="number"
+                    min="1"
+                    step="any"
+                    inputmode="decimal"
+                    placeholder="e.g. 2500"
+                    class="w-full flex-1 rounded-xl border border-slate-200 bg-slate-50/70 px-3.5 py-2.5 font-mono text-sm tabular-nums text-slate-900 placeholder:font-sans placeholder:text-slate-400 focus:border-indigo-600 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-600/20 dark:border-slate-700 dark:bg-slate-950/60 dark:text-slate-100 dark:placeholder:text-slate-500 dark:focus:border-indigo-400 dark:focus:bg-slate-950"
+                  />
+
+                  <div role="group" aria-label="Volume unit" class="inline-flex rounded-xl border border-slate-200 bg-slate-100 p-1 dark:border-slate-700 dark:bg-slate-950 shrink-0">
+                    <button type="button" data-unit="Words" class="unit-btn rounded-lg px-3 py-1.5 text-xs font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer">Words</button>
+                    <button type="button" data-unit="Audio Minutes" class="unit-btn rounded-lg px-3 py-1.5 text-xs font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer">Audio Minutes</button>
+                    <button type="button" data-unit="Pages" class="unit-btn rounded-lg px-3 py-1.5 text-xs font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer">Pages</button>
+                  </div>
+                </div>
+                <p id="err-volume" class="hidden mt-1.5 text-xs font-medium text-amber-700 dark:text-amber-400"></p>
+                <p id="quote-estimate-hint" class="hidden mt-2 text-xs text-slate-600 dark:text-slate-400"></p>
+              </div>
+
+              <!-- Project Notes -->
+              <div>
+                <label for="quote-notes" class="block text-sm font-medium text-slate-800 dark:text-slate-200">
+                  Project Notes
+                </label>
+                <textarea
+                  id="quote-notes"
+                  rows="4"
+                  placeholder="Share domain details, target delivery date, SRT/CAT tool format, or NDA requirements..."
+                  class="mt-1.5 w-full resize-y rounded-xl border border-slate-200 bg-slate-50/70 px-3.5 py-2.5 text-sm leading-relaxed text-slate-900 placeholder:text-slate-400 focus:border-indigo-600 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-600/20 dark:border-slate-700 dark:bg-slate-950/60 dark:text-slate-100 dark:placeholder:text-slate-500 dark:focus:border-indigo-400 dark:focus:bg-slate-950"
+                ></textarea>
+              </div>
+
+              <!-- Action Buttons -->
+              <div class="flex flex-col gap-3 pt-2 sm:flex-row">
+                <button
+                  type="submit"
+                  class="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-indigo-900 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-indigo-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 dark:bg-indigo-600 dark:hover:bg-indigo-500 whitespace-nowrap cursor-pointer"
+                >
+                  <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" /><path d="m21.854 2.147-10.94 10.939" />
+                  </svg>
+                  <span>Send Quote Request via Email</span>
+                </button>
+
+                <button
+                  id="btn-copy-quote"
+                  type="button"
+                  class="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-800 transition-colors hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-500 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800 whitespace-nowrap shrink-0 cursor-pointer"
+                >
+                  <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="14" height="14" x="8" y="8" rx="2" ry="2" /><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                  </svg>
+                  <span>Copy Quote Details</span>
+                </button>
+              </div>
+            </div>
+          </form>
+
+          <!-- Live Brief Preview & Direct Channels -->
+          <aside class="space-y-5 lg:col-span-5">
+            <div class="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="text-sm font-semibold text-slate-900 dark:text-slate-100">Formatted Brief Preview</h3>
+                <span class="text-xs text-slate-500 dark:text-slate-400">Client-side only</span>
+              </div>
+              <pre
+                id="quote-preview-text"
+                class="mt-4 overflow-x-auto whitespace-pre-wrap rounded-xl border border-slate-100 bg-slate-50 p-4 font-mono text-xs leading-relaxed text-slate-700 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300"
+              ></pre>
+            </div>
+
+            <div class="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+              <h3 class="text-sm font-semibold text-slate-900 dark:text-slate-100">Direct Channels</h3>
+              <dl class="mt-4 space-y-3 text-sm">
+                <div class="flex items-center justify-between gap-4">
+                  <dt class="inline-flex items-center gap-2 text-slate-500 dark:text-slate-400">
+                    <svg class="h-4 w-4 text-indigo-700 dark:text-indigo-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                    </svg>
+                    <span>Direct Email</span>
+                  </dt>
+                  <dd>
+                    <a href="mailto:dhanushe340@gmail.com" class="font-mono text-xs font-medium text-indigo-800 hover:underline dark:text-indigo-300">
+                      dhanushe340@gmail.com
+                    </a>
+                  </dd>
+                </div>
+
+                <div class="flex items-center justify-between gap-4 border-t border-slate-100 pt-3 dark:border-slate-800">
+                  <dt class="inline-flex items-center gap-2 text-slate-500 dark:text-slate-400">
+                    <svg class="h-4 w-4 text-emerald-600 dark:text-emerald-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    </svg>
+                    <span>Portfolio</span>
+                  </dt>
+                  <dd>
+                    <a
+                      href="https://dhanushe-translator.github.io/portfolio/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="text-xs font-medium text-emerald-700 hover:underline dark:text-emerald-400"
+                    >
+                      dhanushe-translator.github.io/portfolio
+                    </a>
+                  </dd>
+                </div>
+
+                <div class="flex items-center justify-between gap-4 border-t border-slate-100 pt-3 dark:border-slate-800">
+                  <dt class="inline-flex items-center gap-2 text-slate-500 dark:text-slate-400">
+                    <svg class="h-4 w-4 text-indigo-700 dark:text-indigo-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect width="4" height="12" x="2" y="9" /><circle cx="4" cy="4" r="2" />
+                    </svg>
+                    <span>LinkedIn</span>
+                  </dt>
+                  <dd>
+                    <a
+                      href="https://www.linkedin.com/in/dhanush-e-44ab6a413"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-flex items-center gap-1 text-xs font-semibold text-indigo-800 hover:underline dark:text-indigo-300"
+                    >
+                      <span>LinkedIn Profile / DM</span>
+                      <svg class="h-3 w-3 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M15 3h6v6" /><path d="M10 14 21 3" /><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                      </svg>
+                    </a>
+                  </dd>
+                </div>
+              </dl>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <!-- Quiet Editorial Footer -->
+    <footer class="mt-16 border-t border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-950">
+      <div class="mx-auto flex max-w-6xl flex-col items-start justify-between gap-4 px-4 py-8 text-xs text-slate-500 sm:flex-row sm:items-center sm:px-6 lg:px-8 dark:text-slate-400">
+        <div class="space-y-1">
+          <p class="font-medium text-slate-700 dark:text-slate-300">
+            Bridging languages with engineering precision.
+          </p>
+          <p>
+            © 2026 Dhanush E. All rights reserved. Built with precision in Tamil Nadu, India.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-4">
+          <a
+            href="mailto:dhanushe340@gmail.com"
+            class="font-mono text-slate-600 transition-colors hover:text-indigo-800 dark:text-slate-400 dark:hover:text-indigo-300"
+          >
+            dhanushe340@gmail.com
+          </a>
+          <span aria-hidden="true">·</span>
+          <a
+            href="https://dhanushe-translator.github.io/portfolio/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-slate-600 transition-colors hover:text-indigo-800 dark:text-slate-400 dark:hover:text-indigo-300"
+          >
+            Portfolio
+          </a>
+          <span aria-hidden="true">·</span>
+          <a
+            href="https://www.linkedin.com/in/dhanush-e-44ab6a413"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-1 font-medium text-indigo-800 transition-colors hover:text-indigo-600 dark:text-indigo-300 dark:hover:text-indigo-200"
+          >
+            <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect width="4" height="12" x="2" y="9" /><circle cx="4" cy="4" r="2" />
+            </svg>
+            <span>LinkedIn Profile / DM</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- iOS Install Guide Modal -->
+    <div
+      id="ios-install-modal"
+      class="hidden fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 p-4 backdrop-blur-sm"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="ios-install-title"
+    >
+      <div class="w-full max-w-sm rounded-xl border border-slate-200 bg-white p-6 shadow-xl dark:border-slate-800 dark:bg-slate-900">
+        <div class="flex items-start justify-between gap-4">
+          <h3 id="ios-install-title" class="text-lg font-semibold text-slate-900 dark:text-slate-100">
+            Install on iPhone / iPad
+          </h3>
+          <button
+            id="ios-modal-close-x"
+            type="button"
+            aria-label="Close installation instructions"
+            class="rounded-lg p-1.5 text-slate-500 transition-colors hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-slate-100 cursor-pointer"
+          >
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
+          </button>
+        </div>
+        <ol class="mt-4 space-y-3 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+          <li class="flex items-start gap-2.5">
+            <span class="mt-0.5 font-mono text-xs font-semibold text-indigo-700 dark:text-indigo-400">1.</span>
+            <span>Tap the <strong class="font-semibold text-slate-900 dark:text-slate-100">Share</strong> button in your Safari toolbar.</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="mt-0.5 font-mono text-xs font-semibold text-indigo-700 dark:text-indigo-400">2.</span>
+            <span>Scroll down and choose <strong class="font-semibold text-slate-900 dark:text-slate-100">Add to Home Screen</strong>.</span>
+          </li>
+        </ol>
+        <button
+          id="ios-modal-close-btn"
+          type="button"
+          class="mt-6 w-full rounded-lg bg-indigo-900 px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-indigo-800 dark:bg-indigo-600 dark:hover:bg-indigo-500 cursor-pointer"
+        >
+          Got It
+        </button>
+      </div>
+    </div>
+
+    <!-- Offline Indicator -->
+    <div
+      id="offline-indicator"
+      role="status"
+      aria-live="polite"
+      class="hidden fixed bottom-4 left-4 z-50 items-center gap-2 rounded-lg border border-amber-500/30 bg-amber-600 px-3.5 py-2 text-xs font-medium text-white shadow-lg"
+    >
+      <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 20h.01" /><path d="M8.5 16.429a5 5 0 0 1 7 0" /><path d="M5 12.859a10 10 0 0 1 5.17-2.69" /><path d="M19 12.859a10 10 0 0 0-2.007-1.523" /><path d="M2 8.82a15 15 0 0 1 4.177-2.643" /><path d="M22 8.82a15 15 0 0 0-11.288-3.764" /><path d="m2 2 20 20" />
+      </svg>
+      <span>Offline Mode — Calculator and studio tools remain fully available.</span>
+    </div>
+
+    <!-- Toast Notifications Container -->
+    <div
+      id="toast-container"
+      aria-live="polite"
+      class="pointer-events-none fixed right-4 bottom-4 z-50 flex w-full max-w-sm flex-col gap-2"
+    ></div>
+
+    <!-- =======================================================================
+         STANDALONE APPLICATION LOGIC (ZERO EXTERNAL BUILD DEPENDENCIES)
+    ======================================================================== -->
+    <script>
+      (function () {
+        'use strict';
+
+        // Constants
+        var PORTFOLIO_URL = 'https://dhanushe-translator.github.io/portfolio/';
+        var CONTACT_EMAIL = 'dhanushe340@gmail.com';
+        var THEME_STORAGE_KEY = 'dhanush-studio-theme';
+        var MAX_SAFE_CPS = 17;
+        var MAX_SUBTITLE_LINE_CHARS = 42;
+        var RATE_INR_PER_WORD = 2.0;
+        var RATE_EUR_PER_WORD = 0.04;
+        var EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        var CALCULATOR_SAMPLES = {
+          tamilSubtitle: {
+            label: 'Tamil Subtitle Sample',
+            duration: 4,
+            text: 'மின்சார வாகனத்தின் பேட்டரி வெப்பநிலையை\nஉடனுக்குடன் கண்காணிக்கவும்.',
+          },
+          englishFast: {
+            label: 'Fast English SRT (Split Alert)',
+            duration: 3,
+            text: 'Always disconnect the high-voltage battery terminal before inspecting the inverter circuit.\nVerify zero residual voltage with a calibrated multimeter.',
+          },
+          bilingualTechnical: {
+            label: 'Bilingual Technical Sample',
+            duration: 6,
+            text: 'Ensure proper grounding before power-on.\nமின் இணைப்பை இயக்கும் முன் சரியான பூமி இணைப்பை உறுதி செய்க.',
+          },
+          creatorReelHook: {
+            label: 'Creator Reel Hook',
+            duration: 4,
+            text: 'Wait—did you know 1 tiny setting doubles\nஉங்கள் பேட்டரி ஆயுளை இரட்டிப்பாக்கும்?',
+          },
+        };
+
+        // Grapheme segmenter for accurate Tamil + Latin visual character counting
+        var graphemeSegmenter =
+          typeof Intl !== 'undefined' && 'Segmenter' in Intl
+            ? new Intl.Segmenter('ta', { granularity: 'grapheme' })
+            : null;
+
+        function countGraphemes(input) {
+          if (!input) return 0;
+          if (graphemeSegmenter) {
+            var count = 0;
+            for (var _ of graphemeSegmenter.segment(input)) {
+              count += 1;
+            }
+            return count;
+          }
+          return Array.from(input).length;
+        }
+
+        function formatInr(amount) {
+          return new Intl.NumberFormat('en-IN', {
+            style: 'currency',
+            currency: 'INR',
+            minimumFractionDigits: 2,
+            maximumFractionDigits: 2,
+          }).format(amount);
+        }
+
+        function formatEur(amount) {
+          return new Intl.NumberFormat('en-IE', {
+            style: 'currency',
+            currency: 'EUR',
+            minimumFractionDigits: 2,
+            maximumFractionDigits: 2,
+          }).format(amount);
+        }
+
+        function copyToClipboard(text) {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            return navigator.clipboard.writeText(text).then(
+              function () {
+                return true;
+              },
+              function () {
+                return fallbackCopy(text);
+              }
+            );
+          }
+          return Promise.resolve(fallbackCopy(text));
+        }
+
+        function fallbackCopy(text) {
+          try {
+            var ta = document.createElement('textarea');
+            ta.value = text;
+            ta.setAttribute('readonly', '');
+            ta.style.position = 'fixed';
+            ta.style.top = '-9999px';
+            ta.style.left = '-9999px';
+            document.body.appendChild(ta);
+            ta.select();
+            var ok = document.execCommand('copy');
+            document.body.removeChild(ta);
+            return ok;
+          } catch (e) {
+            return false;
+          }
+        }
+
+        // -------------------------------------------------------------------
+        // Toast Notification System (XSS-safe DOM creation)
+        // -------------------------------------------------------------------
+        var toastContainer = document.getElementById('toast-container');
+
+        function showToast(message, tone) {
+          tone = tone || 'info';
+          while (toastContainer.children.length >= 3) {
+            toastContainer.removeChild(toastContainer.firstChild);
+          }
+
+          var card = document.createElement('div');
+          card.setAttribute('role', 'status');
+          card.className =
+            'pointer-events-auto flex items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-medium text-slate-900 shadow-lg dark:border-slate-800 dark:bg-slate-900 dark:text-slate-100';
+
+          var left = document.createElement('div');
+          left.className = 'flex items-center gap-2.5 min-w-0';
+
+          var dot = document.createElement('span');
+          dot.setAttribute('aria-hidden', 'true');
+          dot.className =
+            'h-2 w-2 rounded-full shrink-0 ' +
+            (tone === 'success'
+              ? 'bg-emerald-500'
+              : tone === 'warning'
+              ? 'bg-amber-500'
+              : 'bg-indigo-500');
+
+          var textEl = document.createElement('span');
+          textEl.className = 'truncate';
+          textEl.textContent = message;
+
+          left.appendChild(dot);
+          left.appendChild(textEl);
+
+          var closeBtn = document.createElement('button');
+          closeBtn.type = 'button';
+          closeBtn.setAttribute('aria-label', 'Dismiss notification');
+          closeBtn.className =
+            'rounded-md px-1.5 py-0.5 text-xs text-slate-400 transition-colors hover:bg-slate-100 hover:text-slate-700 dark:hover:bg-slate-800 dark:hover:text-slate-200 cursor-pointer shrink-0';
+          closeBtn.textContent = '✕';
+          closeBtn.addEventListener('click', function () {
+            if (card.parentNode) card.parentNode.removeChild(card);
+          });
+
+          card.appendChild(left);
+          card.appendChild(closeBtn);
+          toastContainer.appendChild(card);
+
+          window.setTimeout(function () {
+            if (card.parentNode) card.parentNode.removeChild(card);
+          }, 3400);
+        }
+
+        // -------------------------------------------------------------------
+        // Theme System (Dark / Light Mode)
+        // -------------------------------------------------------------------
+        var themeToggleBtn = document.getElementById('theme-toggle-btn');
+        var iconSun = document.getElementById('icon-sun');
+        var iconMoon = document.getElementById('icon-moon');
+        var themeColorMeta = document.querySelector('meta[name="theme-color"]');
+
+        function syncThemeUI() {
+          var isDark = document.documentElement.classList.contains('dark');
+          iconSun.classList.toggle('hidden', !isDark);
+          iconMoon.classList.toggle('hidden', isDark);
+          var label = isDark ? 'Switch to light mode' : 'Switch to dark mode';
+          themeToggleBtn.setAttribute('aria-label', label);
+          themeToggleBtn.setAttribute('title', label);
+          if (themeColorMeta) {
+            themeColorMeta.setAttribute('content', isDark ? '#0F172A' : '#312E81');
+          }
+        }
+
+        themeToggleBtn.addEventListener('click', function () {
+          var isDark = document.documentElement.classList.toggle('dark');
+          try {
+            localStorage.setItem(THEME_STORAGE_KEY, isDark ? 'dark' : 'light');
+          } catch (e) {}
+          syncThemeUI();
+        });
+
+        syncThemeUI();
+
+        // -------------------------------------------------------------------
+        // Tab Switching
+        // -------------------------------------------------------------------
+        var activeTab = 'calculator';
+        var workspaceEl = document.getElementById('studio-workspace');
+        var tabButtons = document.querySelectorAll('.studio-tab');
+        var headerNavLinks = document.querySelectorAll('.header-nav-link');
+        var panels = {
+          calculator: document.getElementById('panel-calculator'),
+          services: document.getElementById('panel-services'),
+          quote: document.getElementById('panel-quote'),
+        };
+
+        function setActiveTab(tabId, shouldScroll) {
+          activeTab = tabId;
+
+          Object.keys(panels).forEach(function (key) {
+            panels[key].classList.toggle('hidden', key !== tabId);
+          });
+
+          tabButtons.forEach(function (btn) {
+            var isSelected = btn.getAttribute('data-tab') === tabId;
+            btn.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+            var icon = btn.querySelector('.tab-icon');
+            if (isSelected) {
+              btn.classList.add('bg-white', 'text-indigo-950', 'shadow-sm', 'dark:bg-indigo-950/90', 'dark:text-white');
+              btn.classList.remove('text-slate-600', 'hover:text-slate-900', 'dark:text-slate-400', 'dark:hover:text-slate-100');
+              if (icon) {
+                icon.classList.add('text-emerald-600', 'dark:text-emerald-400');
+                icon.classList.remove('text-slate-400', 'dark:text-slate-500');
+              }
+            } else {
+              btn.classList.remove('bg-white', 'text-indigo-950', 'shadow-sm', 'dark:bg-indigo-950/90', 'dark:text-white');
+              btn.classList.add('text-slate-600', 'hover:text-slate-900', 'dark:text-slate-400', 'dark:hover:text-slate-100');
+              if (icon) {
+                icon.classList.remove('text-emerald-600', 'dark:text-emerald-400');
+                icon.classList.add('text-slate-400', 'dark:text-slate-500');
+              }
+            }
+          });
+
+          headerNavLinks.forEach(function (link) {
+            var isSelected = link.getAttribute('data-nav-tab') === tabId;
+            if (isSelected) {
+              link.classList.add('border-indigo-700', 'text-indigo-900', 'dark:border-indigo-400', 'dark:text-white');
+              link.classList.remove('border-transparent', 'text-slate-600', 'hover:text-slate-900', 'dark:text-slate-400', 'dark:hover:text-slate-100');
+            } else {
+              link.classList.remove('border-indigo-700', 'text-indigo-900', 'dark:border-indigo-400', 'dark:text-white');
+              link.classList.add('border-transparent', 'text-slate-600', 'hover:text-slate-900', 'dark:text-slate-400', 'dark:hover:text-slate-100');
+            }
+          });
+
+          if (shouldScroll && workspaceEl) {
+            workspaceEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        }
+
+        tabButtons.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            setActiveTab(btn.getAttribute('data-tab'), false);
+          });
+        });
+
+        document.querySelectorAll('[data-nav-tab]').forEach(function (el) {
+          el.addEventListener('click', function () {
+            setActiveTab(
+              el.getAttribute('data-nav-tab'),
+              el.getAttribute('data-scroll') === 'true'
+            );
+          });
+        });
+
+        setActiveTab('calculator', false);
+
+        // -------------------------------------------------------------------
+        // Tab 1: Localization & Subtitle Calculator
+        // -------------------------------------------------------------------
+        var calcTextarea = document.getElementById('localization-textarea');
+        var durationInput = document.getElementById('video-duration-input');
+        var durationPresetBtns = document.querySelectorAll('.duration-preset-btn');
+        var scriptSummaryEl = document.getElementById('calc-script-summary');
+        var lineDotEl = document.getElementById('calc-line-dot');
+        var lineCountEl = document.getElementById('calc-line-count');
+
+        var metricWordCount = document.getElementById('metric-word-count');
+        var metricWordLabel = document.getElementById('metric-word-label');
+        var metricCharsWith = document.getElementById('metric-chars-with');
+        var metricCharsWithout = document.getElementById('metric-chars-without');
+        var metricCpsValue = document.getElementById('metric-cps-value');
+        var cpsBadgeSafe = document.getElementById('cps-badge-safe');
+        var cpsBadgeFast = document.getElementById('cps-badge-fast');
+        var cpsBadgeIdle = document.getElementById('cps-badge-idle');
+        var cpsGuidance = document.getElementById('cps-guidance');
+        var metricCostInr = document.getElementById('metric-cost-inr');
+        var metricCostEur = document.getElementById('metric-cost-eur');
+        var btnCalcToQuote = document.getElementById('btn-calc-to-quote');
+        var btnCalcToQuoteLabel = document.getElementById('btn-calc-to-quote-label');
+
+        var lineComplianceBox = document.getElementById('line-compliance-box');
+        var lineIconWarn = document.getElementById('line-icon-warn');
+        var lineIconOk = document.getElementById('line-icon-ok');
+        var lineComplianceTitle = document.getElementById('line-compliance-title');
+        var lineComplianceSub = document.getElementById('line-compliance-sub');
+        var lineIssuesList = document.getElementById('line-issues-list');
+
+        var latestAnalysis = null;
+
+        function analyzeText(text, durationSec) {
+          var normalized = text.replace(/\r\n/g, '\n');
+          var trimmed = normalized.trim();
+          var wordCount = trimmed ? trimmed.split(/\s+/).filter(Boolean).length : 0;
+
+          var withoutNewlines = normalized.replace(/\n/g, '');
+          var charsWithSpaces = countGraphemes(withoutNewlines);
+          var charsWithoutSpaces = countGraphemes(normalized.replace(/\s+/g, ''));
+          var subtitleChars = countGraphemes(
+            normalized
+              .split('\n')
+              .map(function (l) {
+                return l.trim();
+              })
+              .filter(function (l) {
+                return l.length > 0;
+              })
+              .join(' ')
+          );
+
+          var rawLines = normalized.length > 0 ? normalized.split('\n') : [];
+          var lines = rawLines.map(function (lineText, idx) {
+            var charCount = countGraphemes(lineText);
+            var exceedsLimit = charCount > MAX_SUBTITLE_LINE_CHARS;
+            return {
+              lineNumber: idx + 1,
+              text: lineText,
+              charCount: charCount,
+              exceedsLimit: exceedsLimit,
+              excessChars: exceedsLimit ? charCount - MAX_SUBTITLE_LINE_CHARS : 0,
+            };
+          });
+
+          var overLimitLines = lines.filter(function (l) {
+            return l.exceedsLimit;
+          });
+          var longestLineLength = lines.reduce(function (max, l) {
+            return l.charCount > max ? l.charCount : max;
+          }, 0);
+
+          var hasDuration = isFinite(durationSec) && durationSec > 0;
+          var hasContent = subtitleChars > 0;
+
+          var cps = null;
+          var cpsStatus = 'idle';
+          var recommendedMinSeconds = null;
+
+          if (hasContent && hasDuration) {
+            cps = subtitleChars / durationSec;
+            if (cps <= MAX_SAFE_CPS) {
+              cpsStatus = 'safe';
+            } else {
+              cpsStatus = 'too-fast';
+              recommendedMinSeconds = Math.ceil((subtitleChars / MAX_SAFE_CPS) * 10) / 10;
+            }
+          }
+
+          var detectedScripts = [];
+          if (/[A-Za-z]/.test(normalized)) detectedScripts.push('English');
+          if (/[\u0B80-\u0BFF]/.test(normalized)) detectedScripts.push('Tamil');
+
+          return {
+            wordCount: wordCount,
+            charsWithSpaces: charsWithSpaces,
+            charsWithoutSpaces: charsWithoutSpaces,
+            lineCount: rawLines.length,
+            longestLineLength: longestLineLength,
+            overLimitLines: overLimitLines,
+            cps: cps,
+            cpsStatus: cpsStatus,
+            recommendedMinSeconds: recommendedMinSeconds,
+            estimatedInr: wordCount * RATE_INR_PER_WORD,
+            estimatedEur: wordCount * RATE_EUR_PER_WORD,
+            detectedScripts: detectedScripts,
+          };
+        }
+
+        function getDurationSeconds() {
+          var parsed = parseFloat(durationInput.value);
+          return isFinite(parsed) && parsed > 0 ? parsed : 0;
+        }
+
+        function syncDurationPresetHighlight() {
+          var current = getDurationSeconds();
+          durationPresetBtns.forEach(function (btn) {
+            var presetVal = parseFloat(btn.getAttribute('data-duration'));
+            var active = current === presetVal;
+            if (active) {
+              btn.className =
+                'duration-preset-btn rounded-md px-2.5 py-1 font-mono tabular-nums transition-colors cursor-pointer bg-indigo-900 text-white dark:bg-indigo-600';
+            } else {
+              btn.className =
+                'duration-preset-btn rounded-md px-2.5 py-1 font-mono tabular-nums transition-colors cursor-pointer bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700';
+            }
+          });
+        }
+
+        function updateCalculator() {
+          var text = calcTextarea.value;
+          var durationSec = getDurationSeconds();
+          var a = analyzeText(text, durationSec);
+          latestAnalysis = a;
+
+          syncDurationPresetHighlight();
+
+          // Toolbar metadata
+          scriptSummaryEl.textContent =
+            a.detectedScripts.length > 0
+              ? a.detectedScripts.join(' · ')
+              : 'English & Tamil Unicode ready';
+
+          if (a.lineCount > 0) {
+            lineDotEl.classList.remove('hidden');
+            lineCountEl.classList.remove('hidden');
+            lineCountEl.textContent = a.lineCount + (a.lineCount === 1 ? ' line' : ' lines');
+          } else {
+            lineDotEl.classList.add('hidden');
+            lineCountEl.classList.add('hidden');
+          }
+
+          // Word & char metrics
+          metricWordCount.textContent = a.wordCount.toLocaleString();
+          metricWordLabel.textContent = a.wordCount === 1 ? 'word' : 'words';
+          metricCharsWith.textContent = a.charsWithSpaces.toLocaleString();
+          metricCharsWithout.textContent = a.charsWithoutSpaces.toLocaleString();
+
+          // CPS metrics
+          metricCpsValue.textContent = a.cps !== null ? a.cps.toFixed(1) : '0.0';
+          cpsBadgeSafe.classList.toggle('hidden', a.cpsStatus !== 'safe');
+          cpsBadgeFast.classList.toggle('hidden', a.cpsStatus !== 'too-fast');
+          cpsBadgeIdle.classList.toggle('hidden', a.cpsStatus !== 'idle');
+
+          cpsGuidance.textContent = '';
+          if (a.cpsStatus === 'too-fast' && a.recommendedMinSeconds) {
+            cpsGuidance.appendChild(document.createTextNode('Extend cue to at least '));
+            var recStrong = document.createElement('strong');
+            recStrong.className = 'font-mono font-semibold tabular-nums text-amber-700 dark:text-amber-300';
+            recStrong.textContent = a.recommendedMinSeconds + 's';
+            cpsGuidance.appendChild(recStrong);
+            cpsGuidance.appendChild(document.createTextNode(' or split across two subtitles.'));
+          } else if (a.cpsStatus === 'safe') {
+            cpsGuidance.appendChild(document.createTextNode('Comfortable viewer pacing across '));
+            var durStrong = document.createElement('strong');
+            durStrong.className = 'font-mono font-semibold tabular-nums text-slate-900 dark:text-slate-100';
+            durStrong.textContent = durationSec + 's';
+            cpsGuidance.appendChild(durStrong);
+            cpsGuidance.appendChild(document.createTextNode(' display window.'));
+          } else {
+            cpsGuidance.textContent = 'Broadcast benchmark: ≤ 17 characters per second.';
+          }
+
+          // Cost metrics
+          metricCostInr.textContent = formatInr(a.estimatedInr);
+          metricCostEur.textContent = formatEur(a.estimatedEur);
+          btnCalcToQuoteLabel.textContent =
+            a.wordCount > 0
+              ? 'Request Quote for ' + a.wordCount.toLocaleString() + ' Words'
+              : 'Open Instant Quote Form';
+
+          // 42-char compliance box
+          if (text.trim().length === 0) {
+            lineComplianceBox.classList.add('hidden');
+          } else {
+            lineComplianceBox.classList.remove('hidden');
+            var hasIssues = a.overLimitLines.length > 0;
+            lineComplianceBox.className =
+              'rounded-2xl border p-5 ' +
+              (hasIssues
+                ? 'border-amber-200 bg-amber-50/70 dark:border-amber-900/60 dark:bg-amber-950/30'
+                : 'border-emerald-200 bg-emerald-50/60 dark:border-emerald-900/60 dark:bg-emerald-950/25');
+
+            lineIconWarn.classList.toggle('hidden', !hasIssues);
+            lineIconOk.classList.toggle('hidden', hasIssues);
+
+            lineComplianceTitle.className =
+              'text-sm font-semibold ' +
+              (hasIssues
+                ? 'text-amber-950 dark:text-amber-200'
+                : 'text-emerald-950 dark:text-emerald-200');
+            lineComplianceTitle.textContent = hasIssues
+              ? 'Line-Length Warning: ' +
+                a.overLimitLines.length +
+                (a.overLimitLines.length === 1 ? ' line exceeds' : ' lines exceed') +
+                ' the 42-character subtitle limit'
+              : 'Line-Break Compliance Passed: All lines are within 42 characters';
+
+            lineComplianceSub.className =
+              'mt-1 text-xs ' +
+              (hasIssues
+                ? 'text-amber-900/80 dark:text-amber-300/80'
+                : 'text-emerald-900/80 dark:text-emerald-300/80');
+            lineComplianceSub.textContent =
+              'Longest line: ' +
+              a.longestLineLength +
+              ' / 42 characters. Broadcast SRT standards recommend breaking lines at or below 42 characters for single-glance legibility.';
+
+            lineIssuesList.textContent = '';
+            if (hasIssues) {
+              lineIssuesList.classList.remove('hidden');
+              a.overLimitLines.forEach(function (line) {
+                var li = document.createElement('li');
+                li.className =
+                  'flex flex-col gap-1 py-2.5 sm:flex-row sm:items-center sm:justify-between sm:gap-4';
+
+                var leftDiv = document.createElement('div');
+                leftDiv.className = 'flex items-baseline gap-2.5 min-w-0';
+
+                var numSpan = document.createElement('span');
+                numSpan.className =
+                  'font-mono font-semibold tabular-nums text-amber-800 dark:text-amber-300 shrink-0';
+                numSpan.textContent = 'Line ' + line.lineNumber;
+
+                var txtSpan = document.createElement('span');
+                txtSpan.className = 'truncate text-amber-950 dark:text-amber-100';
+                txtSpan.textContent = line.text;
+
+                leftDiv.appendChild(numSpan);
+                leftDiv.appendChild(txtSpan);
+
+                var rightSpan = document.createElement('span');
+                rightSpan.className =
+                  'font-mono font-semibold tabular-nums text-amber-800 dark:text-amber-300 shrink-0';
+                rightSpan.textContent = line.charCount + ' chars (+' + line.excessChars + ' over)';
+
+                li.appendChild(leftDiv);
+                li.appendChild(rightSpan);
+                lineIssuesList.appendChild(li);
+              });
+            } else {
+              lineIssuesList.classList.add('hidden');
+            }
+          }
+        }
+
+        calcTextarea.addEventListener('input', updateCalculator);
+        durationInput.addEventListener('input', updateCalculator);
+
+        durationPresetBtns.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            durationInput.value = btn.getAttribute('data-duration');
+            updateCalculator();
+          });
+        });
+
+        // Sample Loaders
+        document.querySelectorAll('.sample-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var key = btn.getAttribute('data-sample');
+            var sample = CALCULATOR_SAMPLES[key];
+            if (!sample) return;
+            calcTextarea.value = sample.text;
+            durationInput.value = String(sample.duration);
+            updateCalculator();
+            showToast('Loaded "' + sample.label + '".', 'info');
+          });
+        });
+
+        // Quick Text Formatting Buttons
+        document.querySelectorAll('.format-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var mode = btn.getAttribute('data-format');
+            var current = calcTextarea.value;
+            if (!current.trim()) {
+              showToast('Enter text first to apply formatting.', 'info');
+              return;
+            }
+            if (mode === 'uppercase') {
+              calcTextarea.value = current.toUpperCase();
+              showToast('Converted text to UPPERCASE.', 'success');
+            } else if (mode === 'lowercase') {
+              calcTextarea.value = current.toLowerCase();
+              showToast('Converted text to lowercase.', 'success');
+            } else if (mode === 'title') {
+              calcTextarea.value = current.replace(
+                /[A-Za-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u00FF]+/g,
+                function (word) {
+                  return word.charAt(0).toUpperCase() + word.slice(1).toLowerCase();
+                }
+              );
+              showToast('Converted text to Title Case.', 'success');
+            } else if (mode === 'clean-spaces') {
+              calcTextarea.value = current
+                .replace(/\r\n/g, '\n')
+                .split('\n')
+                .map(function (line) {
+                  return line.replace(/[ \t]+/g, ' ').trim();
+                })
+                .join('\n')
+                .replace(/\n{3,}/g, '\n\n')
+                .trim();
+              showToast('Cleaned extra spaces and blank gaps.', 'success');
+            }
+            updateCalculator();
+          });
+        });
+
+        // Copy Analysis
+        document.getElementById('btn-copy-analysis').addEventListener('click', function () {
+          if (!calcTextarea.value.trim() || !latestAnalysis) {
+            showToast('Enter English or Tamil text before copying analysis.', 'info');
+            return;
+          }
+          var a = latestAnalysis;
+          var durationSec = getDurationSeconds();
+          var cpsLine =
+            a.cps !== null
+              ? a.cps.toFixed(1) +
+                ' CPS (' +
+                (a.cpsStatus === 'safe'
+                  ? 'Safe — Optimal ≤ 17 CPS'
+                  : 'Too Fast — Needs Split (Min ' + a.recommendedMinSeconds + 's recommended)') +
+                ')'
+              : 'Not calculated (enter text and video duration)';
+
+          var lineCheck =
+            a.overLimitLines.length === 0
+              ? 'Pass — All lines within 42 characters (longest: ' + a.longestLineLength + ')'
+              : 'Warning — ' +
+                a.overLimitLines.length +
+                ' line(s) exceed 42 chars: ' +
+                a.overLimitLines
+                  .map(function (l) {
+                    return 'Line ' + l.lineNumber + ' (' + l.charCount + ' chars)';
+                  })
+                  .join(', ');
+
+          var report = [
+            'Localization & Subtitle Analysis — Dhanush E | Localization Studio',
+            '----------------------------------------------------------------',
+            'Detected Script(s): ' + (a.detectedScripts.length ? a.detectedScripts.join(' + ') : 'None detected'),
+            'Word Count: ' + a.wordCount.toLocaleString(),
+            'Characters (with spaces): ' + a.charsWithSpaces.toLocaleString(),
+            'Characters (without spaces): ' + a.charsWithoutSpaces.toLocaleString(),
+            'Duration Entered: ' + (durationSec > 0 ? durationSec + 's' : 'Not set'),
+            'Reading Speed (CPS): ' + cpsLine,
+            'Line-Break Compliance (42-char rule): ' + lineCheck,
+            'Estimated Translation Cost: ' +
+              formatInr(a.estimatedInr) +
+              ' (₹2.00/word) | ' +
+              formatEur(a.estimatedEur) +
+              ' (€0.04/word)',
+            '----------------------------------------------------------------',
+            'Portfolio: ' + PORTFOLIO_URL,
+            'Direct Contact: ' + CONTACT_EMAIL,
+          ].join('\n');
+
+          copyToClipboard(report).then(function (ok) {
+            showToast(
+              ok ? 'Analysis summary copied to clipboard.' : 'Could not access clipboard in this browser.',
+              ok ? 'success' : 'warning'
+            );
+          });
+        });
+
+        // Clear Text
+        document.getElementById('btn-clear-text').addEventListener('click', function () {
+          if (!calcTextarea.value) {
+            showToast('Editor is already empty.', 'info');
+            return;
+          }
+          calcTextarea.value = '';
+          updateCalculator();
+          showToast('Text cleared.', 'info');
+        });
+
+        // Send Calculator Metrics directly into Quote Tab
+        btnCalcToQuote.addEventListener('click', function () {
+          var a = latestAnalysis;
+          prefillQuote({
+            serviceCategory: 'English ⇄ Tamil Translation & Localization',
+            volume: a && a.wordCount > 0 ? String(a.wordCount) : '',
+            unit: 'Words',
+            notes:
+              a && a.wordCount > 0
+                ? 'Prepared from Studio Calculator — ' +
+                  a.wordCount +
+                  ' words (' +
+                  a.charsWithSpaces +
+                  ' characters with spaces). Estimated reference: ' +
+                  formatInr(a.estimatedInr) +
+                  ' / ' +
+                  formatEur(a.estimatedEur) +
+                  '.'
+                : null,
+          });
+        });
+
+        updateCalculator();
+
+        // -------------------------------------------------------------------
+        // Tab 2: Services -> Quote Handoff
+        // -------------------------------------------------------------------
+        document.querySelectorAll('.service-quote-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            prefillQuote({
+              serviceCategory: btn.getAttribute('data-quote-service'),
+              unit: btn.getAttribute('data-quote-unit') || 'Words',
+            });
+          });
+        });
+
+        // -------------------------------------------------------------------
+        // Tab 3: Instant Quote & Direct Contact
+        // -------------------------------------------------------------------
+        var quoteForm = document.getElementById('quote-form');
+        var qName = document.getElementById('quote-client-name');
+        var qEmail = document.getElementById('quote-email');
+        var qService = document.getElementById('quote-service');
+        var qVolume = document.getElementById('quote-volume');
+        var qNotes = document.getElementById('quote-notes');
+        var qErrName = document.getElementById('err-client-name');
+        var qErrEmail = document.getElementById('err-email');
+        var qErrVolume = document.getElementById('err-volume');
+        var qEstimateHint = document.getElementById('quote-estimate-hint');
+        var qPreviewText = document.getElementById('quote-preview-text');
+        var unitBtns = document.querySelectorAll('.unit-btn');
+        var activeUnit = 'Words';
+
+        function syncUnitButtons() {
+          unitBtns.forEach(function (btn) {
+            var isSelected = btn.getAttribute('data-unit') === activeUnit;
+            if (isSelected) {
+              btn.className =
+                'unit-btn rounded-lg px-3 py-1.5 text-xs font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer bg-white text-indigo-900 shadow-sm dark:bg-slate-800 dark:text-slate-100';
+            } else {
+              btn.className =
+                'unit-btn rounded-lg px-3 py-1.5 text-xs font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-200';
+            }
+          });
+          qVolume.placeholder =
+            activeUnit === 'Words'
+              ? 'e.g. 2500'
+              : activeUnit === 'Audio Minutes'
+              ? 'e.g. 30'
+              : 'e.g. 15';
+        }
+
+        function buildFormattedQuoteBody() {
+          var numericVol = parseFloat(qVolume.value);
+          var hasPosVol = isFinite(numericVol) && numericVol > 0;
+
+          var lines = [
+            'Quote Request — Dhanush E | Localization Studio',
+            '--------------------------------------------------',
+            'Client / Agency: ' + (qName.value.trim() || '[Not provided]'),
+            'Reply Email: ' + (qEmail.value.trim() || '[Not provided]'),
+            'Service Category: ' + qService.value,
+            'Estimated Volume: ' +
+              (qVolume.value.trim() ? qVolume.value.trim() + ' ' + activeUnit : '[Not provided]'),
+          ];
+
+          if (activeUnit === 'Words' && hasPosVol) {
+            lines.push(
+              'Reference Estimate (Standard Word Rate): ' +
+                formatInr(numericVol * RATE_INR_PER_WORD) +
+                ' (₹2.00/word) | ' +
+                formatEur(numericVol * RATE_EUR_PER_WORD) +
+                ' (€0.04/word)'
+            );
+          }
+
+          lines.push(
+            '',
+            'Project Notes & Requirements:',
+            qNotes.value.trim() || 'No additional notes provided.',
+            '--------------------------------------------------',
+            'Sent via Dhanush E – Tamil Localization & Linguistic Studio'
+          );
+
+          return lines.join('\n');
+        }
+
+        function updateQuotePreview() {
+          qPreviewText.textContent = buildFormattedQuoteBody();
+
+          var numericVol = parseFloat(qVolume.value);
+          if (activeUnit === 'Words' && isFinite(numericVol) && numericVol > 0) {
+            qEstimateHint.classList.remove('hidden');
+            qEstimateHint.textContent = '';
+            qEstimateHint.appendChild(document.createTextNode('Reference translation estimate: '));
+
+            var inrSpan = document.createElement('span');
+            inrSpan.className = 'font-mono font-semibold tabular-nums text-indigo-800 dark:text-indigo-300';
+            inrSpan.textContent = formatInr(numericVol * RATE_INR_PER_WORD);
+
+            var eurSpan = document.createElement('span');
+            eurSpan.className = 'font-mono font-semibold tabular-nums text-emerald-700 dark:text-emerald-400';
+            eurSpan.textContent = formatEur(numericVol * RATE_EUR_PER_WORD);
+
+            qEstimateHint.appendChild(inrSpan);
+            qEstimateHint.appendChild(document.createTextNode(' · '));
+            qEstimateHint.appendChild(eurSpan);
+          } else {
+            qEstimateHint.classList.add('hidden');
+          }
+        }
+
+        function setFieldError(inputEl, errEl, msg) {
+          if (msg) {
+            errEl.textContent = msg;
+            errEl.classList.remove('hidden');
+            inputEl.setAttribute('aria-invalid', 'true');
+          } else {
+            errEl.textContent = '';
+            errEl.classList.add('hidden');
+            inputEl.removeAttribute('aria-invalid');
+          }
+        }
+
+        function validateQuoteForm() {
+          var valid = true;
+          if (!qName.value.trim()) {
+            setFieldError(qName, qErrName, 'Please enter your name or agency name.');
+            valid = false;
+          } else {
+            setFieldError(qName, qErrName, '');
+          }
+
+          if (!qEmail.value.trim()) {
+            setFieldError(qEmail, qErrEmail, 'Please provide a contact email address.');
+            valid = false;
+          } else if (!EMAIL_PATTERN.test(qEmail.value.trim())) {
+            setFieldError(qEmail, qErrEmail, 'Please enter a valid email address.');
+            valid = false;
+          } else {
+            setFieldError(qEmail, qErrEmail, '');
+          }
+
+          var numericVol = parseFloat(qVolume.value);
+          if (!qVolume.value.trim() || !isFinite(numericVol) || numericVol <= 0) {
+            setFieldError(qVolume, qErrVolume, 'Please enter a positive word count, duration, or page count.');
+            valid = false;
+          } else {
+            setFieldError(qVolume, qErrVolume, '');
+          }
+
+          return valid;
+        }
+
+        function prefillQuote(opts) {
+          if (opts.serviceCategory) qService.value = opts.serviceCategory;
+          if (opts.volume !== undefined) qVolume.value = opts.volume;
+          if (opts.unit) {
+            activeUnit = opts.unit;
+            syncUnitButtons();
+          }
+          if (opts.notes) qNotes.value = opts.notes;
+          updateQuotePreview();
+          setActiveTab('quote', true);
+          showToast('Quote form pre-filled with your selected details.', 'info');
+        }
+
+        unitBtns.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            activeUnit = btn.getAttribute('data-unit');
+            syncUnitButtons();
+            updateQuotePreview();
+          });
+        });
+
+        [qName, qEmail, qService, qVolume, qNotes].forEach(function (el) {
+          el.addEventListener('input', function () {
+            if (el === qName) setFieldError(qName, qErrName, '');
+            if (el === qEmail) setFieldError(qEmail, qErrEmail, '');
+            if (el === qVolume) setFieldError(qVolume, qErrVolume, '');
+            updateQuotePreview();
+          });
+          el.addEventListener('change', updateQuotePreview);
+        });
+
+        quoteForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          if (!validateQuoteForm()) {
+            showToast('Please complete the highlighted required fields.', 'warning');
+            return;
+          }
+          var subject = 'Localization Quote Request: ' + qService.value + ' (' + qName.value.trim() + ')';
+          var mailtoHref =
+            'mailto:' +
+            CONTACT_EMAIL +
+            '?subject=' +
+            encodeURIComponent(subject) +
+            '&body=' +
+            encodeURIComponent(buildFormattedQuoteBody());
+
+          var anchor = document.createElement('a');
+          anchor.href = mailtoHref;
+          anchor.style.display = 'none';
+          document.body.appendChild(anchor);
+          anchor.click();
+          document.body.removeChild(anchor);
+
+          showToast('Prepared formatted quote in your email client.', 'success');
+        });
+
+        document.getElementById('btn-copy-quote').addEventListener('click', function () {
+          if (!validateQuoteForm()) {
+            showToast('Please fill in required fields before copying the quote.', 'warning');
+            return;
+          }
+          copyToClipboard(buildFormattedQuoteBody()).then(function (ok) {
+            showToast(
+              ok
+                ? 'Quote details copied — ready for ProZ.com or LinkedIn.'
+                : 'Could not access clipboard in this browser.',
+              ok ? 'success' : 'warning'
+            );
+          });
+        });
+
+        syncUnitButtons();
+        updateQuotePreview();
+
+        // -------------------------------------------------------------------
+        // PWA Install Prompt & Offline Status Indicator
+        // -------------------------------------------------------------------
+        var deferredInstallPrompt = null;
+        var pwaInstallBtn = document.getElementById('pwa-install-btn');
+        var pwaInstallLabel = document.getElementById('pwa-install-label');
+        var iosModal = document.getElementById('ios-install-modal');
+        var offlineIndicator = document.getElementById('offline-indicator');
+
+        var isStandalone =
+          window.matchMedia('(display-mode: standalone)').matches ||
+          window.navigator.standalone === true;
+        var isIOS = /iphone|ipad|ipod/.test(window.navigator.userAgent.toLowerCase());
+
+        if (!isStandalone && isIOS) {
+          pwaInstallLabel.textContent = 'Install on iOS';
+          pwaInstallBtn.classList.remove('hidden');
+          pwaInstallBtn.classList.add('inline-flex');
+        }
+
+        window.addEventListener('beforeinstallprompt', function (e) {
+          e.preventDefault();
+          deferredInstallPrompt = e;
+          if (!isStandalone) {
+            pwaInstallLabel.textContent = 'Install App';
+            pwaInstallBtn.classList.remove('hidden');
+            pwaInstallBtn.classList.add('inline-flex');
+          }
+        });
+
+        window.addEventListener('appinstalled', function () {
+          deferredInstallPrompt = null;
+          pwaInstallBtn.classList.add('hidden');
+          pwaInstallBtn.classList.remove('inline-flex');
+          showToast('Studio app installed to your device.', 'success');
+        });
+
+        pwaInstallBtn.addEventListener('click', function () {
+          if (deferredInstallPrompt) {
+            deferredInstallPrompt.prompt();
+            deferredInstallPrompt.userChoice.then(function (choice) {
+              if (choice.outcome === 'accepted') {
+                deferredInstallPrompt = null;
+                pwaInstallBtn.classList.add('hidden');
+                pwaInstallBtn.classList.remove('inline-flex');
+              }
+            });
+          } else if (isIOS) {
+            iosModal.classList.remove('hidden');
+          }
+        });
+
+        function closeIosModal() {
+          iosModal.classList.add('hidden');
+        }
+        document.getElementById('ios-modal-close-x').addEventListener('click', closeIosModal);
+        document.getElementById('ios-modal-close-btn').addEventListener('click', closeIosModal);
+
+        function syncOnlineStatus() {
+          var online = typeof navigator !== 'undefined' ? navigator.onLine : true;
+          offlineIndicator.classList.toggle('hidden', online);
+          offlineIndicator.classList.toggle('flex', !online);
+        }
+        window.addEventListener('online', syncOnlineStatus);
+        window.addEventListener('offline', syncOnlineStatus);
+        syncOnlineStatus();
+      })();
+    </script>
+  </body>
+</html>
